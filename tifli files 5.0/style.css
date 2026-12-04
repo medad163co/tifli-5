@@ -1,0 +1,15 @@
+
+html {
+    -webkit-tap-highlight-color: transparent;
+  }
+  
+  body {
+    overscroll-behavior-y: contain;
+    -webkit-user-select: none;
+    user-select: none;
+  }
+  
+  button {
+    touch-action: manipulation;
+  }
+  
